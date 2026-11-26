@@ -1,80 +1,120 @@
 <!-- Profile README for https://github.com/Naveen-rs-grad -->
 
 <div align="center">
-  <img src="./profile-banner.svg" alt="Naveen R.S. | Embedded Firmware • Real-Time Systems • Hardware/Software Integration" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:071A2F,35:006D77,70:00B4D8,100:8AFFC1&height=220&section=header&text=NAVEEN%20R.S.&fontSize=58&fontColor=F4FBFF&fontAlignY=38&desc=EMBEDDED%20FIRMWARE%20%E2%80%A2%20REAL-TIME%20SYSTEMS%20%E2%80%A2%20HARDWARE-SOFTWARE%20INTEGRATION&descSize=15&descAlignY=60&animation=fadeIn" alt="Naveen R.S. — Embedded Firmware Engineer" width="100%" />
+</div>
+
+<div align="center">
+  <a href="https://github.com/Naveen-rs-grad"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2800&pause=900&color=00D9C0&center=true&vCenter=true&width=760&lines=I+make+hardware+do+precisely+what+it+should.;From+register-level+firmware+to+system-level+debug.;Real-time+control.+Display+silicon.+Reliable+automation." alt="Embedded systems introduction" /></a>
 </div>
 
 <p align="center">
-  <b>Embedded software engineer focused on reliable firmware, real-time behavior, and hardware/software integration.</b>
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/FOCUS-EMBEDDED%20FIRMWARE-31F3CF?style=for-the-badge&labelColor=101B2A" alt="Focus: Embedded Firmware" />
-  <img src="https://img.shields.io/badge/REAL--TIME-CONTROL-70B7FF?style=for-the-badge&labelColor=101B2A" alt="Real-time control" />
-  <img src="https://img.shields.io/badge/UNIVERSITY%20OF%20MARYLAND-M.ENG.-E03A3E?style=for-the-badge&labelColor=101B2A" alt="University of Maryland M.Eng." />
+  <a href="https://github.com/Naveen-rs-grad"><img src="https://img.shields.io/badge/FOCUS-EMBEDDED%20SYSTEMS-00b4d8?style=for-the-badge&labelColor=071a2f" alt="Focus: Embedded Systems" /></a>
+  <a href="https://www.umd.edu/"><img src="https://img.shields.io/badge/UMD-M.Eng.%20Embedded%20Systems-e03a3e?style=for-the-badge&labelColor=071a2f" alt="M.Eng. Embedded Systems at UMD" /></a>
+  <a href="https://github.com/Naveen-rs-grad"><img src="https://komarev.com/ghpvc/?username=Naveen-rs-grad&style=for-the-badge&color=00b894&label=PROFILE+VIEWS" alt="Profile views" /></a>
 </p>
 
 ---
 
-## 01 &nbsp; ENGINEERING PROFILE
+## `01` / THE ENGINEER
 
-**Embedded Software Engineer — Texas Instruments**  
-**M.Eng. Embedded Systems — University of Maryland**
+I’m an embedded software engineer and **M.Eng. Embedded Systems student at the University of Maryland**, with industry experience building firmware for Texas Instruments DLP display controllers.
 
-## 02 &nbsp; SKILLS
+My work sits where **firmware meets silicon**: real-time control, image-quality features, hardware bring-up, cross-controller synchronization, and test automation. I like getting close to the signal—reading the trace, checking the timing, and following a problem all the way from the board to the code.
+
+```text
+DESIGN  →  IMPLEMENT  →  MEASURE  →  DEBUG  →  SHIP
+```
+
+## `02` / ENGINEERING IMPACT
 
 <table>
   <tr>
-    <td width="50%" valign="top"><h3>▸ Firmware development</h3>Embedded C · C++ · Python<br />ARM Cortex-M · STM32 · ESP32<br />Bare-metal firmware · Register-level debugging</td>
-    <td width="50%" valign="top"><h3>▸ Real-time systems</h3>Task and thread fundamentals<br />Synchronization · Timing · Concurrency<br />RTOS concepts · Deterministic behavior</td>
+    <td width="50%" valign="top">
+      <h3>◈ Memory optimization</h3>
+      Reduced display LUT storage by <b>97%</b> through a compression approach; patent filing in progress.
+    </td>
+    <td width="50%" valign="top">
+      <h3>◈ Real-time display firmware</h3>
+      Built microsecond-level DMD control and dual-controller synchronization for demanding display pipelines.
+    </td>
   </tr>
   <tr>
-    <td width="50%" valign="top"><h3>▸ Embedded interfaces</h3>I²C · SPI · UART · CAN<br />GPIO · PWM · Sensor integration</td>
-    <td width="50%" valign="top"><h3>▸ Hardware/software integration</h3>FPGA prototyping · Board bring-up<br />Oscilloscopes · Logic analyzers<br />ARM DSTREAM · Fault isolation</td>
+    <td width="50%" valign="top">
+      <h3>◈ Faster startup</h3>
+      Cut LUT loading time by <b>40%</b> compared with the legacy implementation.
+    </td>
+    <td width="50%" valign="top">
+      <h3>◈ Pre-silicon bring-up</h3>
+      Integrated and debugged firmware on FPGA; brought up the first LPCW pre-silicon platform in about <b>24 hours</b>.
+    </td>
   </tr>
   <tr>
-    <td width="50%" valign="top"><h3>▸ Verification & automation</h3>CI/CD · Automated flashing and testing<br />Data capture · Debug logging<br />Regression and validation workflows</td>
-    <td width="50%" valign="top"><h3>▸ Development environment</h3>Linux · Git · QEMU<br />STM32CubeIDE · VS Code<br />Build, debug, and version-control workflows</td>
+    <td width="50%" valign="top">
+      <h3>◈ Customer feature delivery</h3>
+      Delivered AMD FreeSync / variable refresh rate support through customer certification.
+    </td>
+    <td width="50%" valign="top">
+      <h3>◈ Engineering velocity</h3>
+      Built per-PR CI automation to flash, test, and report results across <b>3 repositories</b>.
+    </td>
   </tr>
 </table>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/C-31F3CF?style=flat-square&logo=c&logoColor=101B2A" alt="C" />
-  <img src="https://img.shields.io/badge/C++-70B7FF?style=flat-square&logo=cplusplus&logoColor=101B2A" alt="C++" />
-  <img src="https://img.shields.io/badge/Python-FFD166?style=flat-square&logo=python&logoColor=101B2A" alt="Python" />
-  <img src="https://img.shields.io/badge/ARM-00A9CE?style=flat-square&logo=arm&logoColor=white" alt="ARM" />
-  <img src="https://img.shields.io/badge/STM32-E03A3E?style=flat-square&logo=stmicroelectronics&logoColor=white" alt="STM32" />
-  <img src="https://img.shields.io/badge/ESP32-FF8B5E?style=flat-square&logo=espressif&logoColor=101B2A" alt="ESP32" />
-  <img src="https://img.shields.io/badge/Linux-C8A6FF?style=flat-square&logo=linux&logoColor=101B2A" alt="Linux" />
-  <img src="https://img.shields.io/badge/CI%2FCD-31F3CF?style=flat-square&logo=githubactions&logoColor=101B2A" alt="CI/CD" />
+## `03` / TECHNICAL TOOLKIT
+
+<p>
+  <img src="https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white" alt="C" />
+  <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/ARM_Cortex--M-0091BD?style=flat-square&logo=arm&logoColor=white" alt="ARM Cortex-M" />
+  <img src="https://img.shields.io/badge/STM32-03234B?style=flat-square&logo=stmicroelectronics&logoColor=white" alt="STM32" />
+  <img src="https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white" alt="ESP32" />
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
 </p>
 
-## 03 &nbsp; PROJECTS
+| Area | Hands-on experience |
+|:--|:--|
+| **Firmware** | C, C++, Python · ARM Cortex-M · STM32 · ESP32 · register-level debugging |
+| **Real-time & control** | Microsecond-level control · PWM · tachometer feedback · synchronization · RTOS concepts |
+| **Interfaces** | I²C · SPI · UART · CAN · GPIO |
+| **Bring-up & debug** | FPGA prototyping · ARM DSTREAM · oscilloscopes · logic analyzers · hardware/software integration |
+| **Build & test** | CI/CD · automated flashing and validation · Linux · Git · QEMU |
+
+## `04` / SELECTED WORK
+
+### Display firmware & silicon integration — Texas Instruments
+
+Production firmware for DLP display controllers: image-quality features, compressed LUT delivery, precise DMD sequencing, synchronized controllers, and customer-facing VRR validation. **The strongest proof is the engineering impact above; this work is proprietary.**
 
 ### PWM fan control loop — [STM repository](https://github.com/Naveen-rs-grad/STM/tree/main/ControlLoop/ControlLoop_DCFan)
 
-An embedded control project using PWM output and tachometer feedback to measure and regulate fan speed. Demonstrates peripheral control, feedback, data capture, and analysis.
+A hands-on embedded control project using PWM output and tachometer feedback to measure and regulate fan speed. Includes controller experiments and captured data for analysis.
 
 ### RehabPulse — wearable knee-angle prototype
 
-A personal embedded prototype using ESP32 and MPU6050 sensors. Exploring sensor integration, calibration, motion measurement, and practical wearable feedback.
+Prototyping a wearable motion-measurement system using ESP32 and MPU6050 sensors, with a focus on practical sensing, calibration, and clear feedback.
 
-## 04 &nbsp; EDUCATION & CURRENT FOCUS
+## `05` / CURRENTLY BUILDING
 
-- **M.Eng. in Embedded Systems**, University of Maryland
-- **Graduate Certificate in Engineering AI**, University of Maryland
-- Current interests: embedded firmware, RTOS, real-time control, hardware/software co-design, and dependable systems
-- Preparing for **Summer 2027 embedded firmware / systems internships**
+- Deepening my embedded systems foundation at **UMD**; also pursuing a **Graduate Certificate in Engineering AI**.
+- Exploring real-time firmware, embedded software architecture, hardware/software co-design, and dependable systems.
+- Preparing for **Summer 2027 embedded firmware / systems internships**.
 
-## 05 &nbsp; GITHUB ACTIVITY
+## `06` / GITHUB ACTIVITY
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Naveen-rs-grad&show_icons=true&hide_border=true&rank_icon=github&bg_color=101b2a&title_color=31f3cf&icon_color=70b7ff&text_color=e6edf3" alt="GitHub contribution stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Naveen-rs-grad&layout=compact&hide_border=true&bg_color=101b2a&title_color=31f3cf&text_color=e6edf3" alt="Most-used languages on GitHub" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Naveen-rs-grad&show_icons=true&hide_border=true&rank_icon=github&bg_color=071a2f&title_color=00d9c0&icon_color=00b4d8&text_color=e6f1ff" alt="GitHub contribution stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Naveen-rs-grad&layout=compact&hide_border=true&bg_color=071a2f&title_color=00d9c0&text_color=e6f1ff" alt="Most-used languages on GitHub" />
 </p>
 
 <p align="center">
-  <a href="https://github.com/Naveen-rs-grad?tab=repositories"><img src="https://img.shields.io/badge/BROWSE-MY%20REPOSITORIES-31F3CF?style=for-the-badge&logo=github&logoColor=101B2A&labelColor=101B2A" alt="Browse my repositories" /></a>
+  <a href="https://github.com/Naveen-rs-grad?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE-MY%20REPOSITORIES-00d9c0?style=for-the-badge&logo=github&logoColor=071a2f&labelColor=071a2f" alt="Explore my repositories" /></a>
 </p>
 
 <p align="center"><i>Good firmware is invisible: the timing is right, the hardware behaves, and the system keeps its promises.</i></p>
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:071A2F,35:006D77,70:00B4D8,100:8AFFC1&height=90&section=footer" alt="" width="100%" />
+</div>
