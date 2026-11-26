@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="390" viewBox="0 0 1440 390" role="img" aria-labelledby="title desc">
+  <title id="title">Naveen R.S. — Embedded Firmware Engineer</title>
+  <desc id="desc">A dark, circuit-board-inspired banner for embedded firmware, real-time systems, and hardware-software integration.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1422"/>
+      <stop offset="0.56" stop-color="#102638"/>
+      <stop offset="1" stop-color="#123a43"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#31f3cf" stop-opacity=".02"/>
+      <stop offset="1" stop-color="#31f3cf" stop-opacity=".16"/>
+    </linearGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0H0V28" fill="none" stroke="#8ea7b7" stroke-opacity=".075" stroke-width="1"/>
+    </pattern>
+    <filter id="softGlow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="1440" height="390" rx="26" fill="url(#bg)"/>
+  <rect width="1440" height="390" rx="26" fill="url(#grid)"/>
+  <rect width="1440" height="390" rx="26" fill="url(#glow)"/>
+  <path d="M0 346H250l38-38h160l32-32h110M0 72h130l28 28h118M1340 0v62l-38 38h-62M1440 322h-94l-26-26h-62" fill="none" stroke="#31f3cf" stroke-opacity=".46" stroke-width="2"/>
+  <path d="M0 360h330l28-28h130M0 52h164l30 30h84M1440 86h-76l-30 30h-74M1440 346h-120l-28-28h-58" fill="none" stroke="#70b7ff" stroke-opacity=".38" stroke-width="2"/>
+  <g fill="#31f3cf" filter="url(#softGlow)">
+    <circle cx="250" cy="346" r="4"/><circle cx="0" cy="72" r="4"/><circle cx="1340" cy="62" r="4"/><circle cx="1320" cy="346" r="4"/>
+  </g>
+  <g transform="translate(1032 92)">
+    <rect x="0" y="0" width="250" height="205" rx="18" fill="#0b1422" fill-opacity=".75" stroke="#31f3cf" stroke-opacity=".9" stroke-width="2"/>
+    <rect x="19" y="19" width="212" height="167" rx="10" fill="#102638" stroke="#70b7ff" stroke-opacity=".46"/>
+    <g stroke="#31f3cf" stroke-opacity=".72" stroke-width="3">
+      <path d="M-16 28h16M-16 56h16M-16 84h16M-16 112h16M-16 140h16M-16 168h16M250 28h16M250 56h16M250 84h16M250 112h16M250 140h16M250 168h16"/>
+      <path d="M34-16v16M66-16v16M98-16v16M130-16v16M162-16v16M194-16v16M34 205v16M66 205v16M98 205v16M130 205v16M162 205v16M194 205v16"/>
+    </g>
+    <text x="125" y="94" fill="#31f3cf" text-anchor="middle" font-family="monospace" font-size="25" font-weight="700" letter-spacing="5">FIRMWARE</text>
+    <path d="M52 118h28l15-20 18 40 18-30 13 10h54" fill="none" stroke="#ffbd69" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="125" y="164" fill="#a9bfce" text-anchor="middle" font-family="monospace" font-size="13" letter-spacing="3">MCU · FPGA · REAL TIME</text>
+  </g>
+  <g fill="#70b7ff" fill-opacity=".9">
+    <circle cx="982" cy="116" r="3"/><circle cx="1312" cy="297" r="3"/><circle cx="956" cy="322" r="3"/>
+  </g>
+  <text x="86" y="84" fill="#31f3cf" font-family="monospace" font-size="15" font-weight="700" letter-spacing="5">EMBEDDED SYSTEMS / ENGINEERING LOG</text>
+  <text x="82" y="174" fill="#f2f7fa" font-family="Arial, Helvetica, sans-serif" font-size="68" font-weight="800" letter-spacing="1">NAVEEN R.S.</text>
+  <path d="M88 198h270" stroke="#e03a3e" stroke-width="5" stroke-linecap="round"/>
+  <text x="88" y="244" fill="#e6edf3" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" letter-spacing="2">EMBEDDED FIRMWARE · REAL-TIME SYSTEMS</text>
+  <text x="88" y="279" fill="#a9bfce" font-family="Arial, Helvetica, sans-serif" font-size="18" letter-spacing="1">Hardware/software integration · Display silicon · Control</text>
+  <g transform="translate(88 321)" font-family="monospace" font-size="12" font-weight="700" letter-spacing="2">
+    <rect width="112" height="32" rx="16" fill="#31f3cf" fill-opacity=".14" stroke="#31f3cf" stroke-opacity=".65"/>
+    <text x="56" y="21" fill="#31f3cf" text-anchor="middle">DESIGN</text>
+    <rect x="124" width="126" height="32" rx="16" fill="#70b7ff" fill-opacity=".12" stroke="#70b7ff" stroke-opacity=".6"/>
+    <text x="187" y="21" fill="#9dceff" text-anchor="middle">DEBUG</text>
+    <rect x="262" width="112" height="32" rx="16" fill="#ffbd69" fill-opacity=".12" stroke="#ffbd69" stroke-opacity=".6"/>
+    <text x="318" y="21" fill="#ffcf8f" text-anchor="middle">DELIVER</text>
+  </g>
+</svg>
