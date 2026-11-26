@@ -5,8 +5,7 @@
 </div>
 
 <p align="center">
-  <b>Firmware is where software meets the signal.</b><br />
-  I build embedded systems that hit their timing, work with their hardware, and hold up in the real world.
+  <b>Embedded software engineer focused on reliable firmware, real-time behavior, and hardware/software integration.</b>
 </p>
 
 <p align="center">
@@ -17,45 +16,25 @@
 
 ---
 
-## 01 &nbsp; ENGINEER PROFILE
+## 01 &nbsp; ENGINEERING PROFILE
 
-I’m an embedded software engineer and **M.Eng. Embedded Systems student at the University of Maryland**, with industry experience building firmware for Texas Instruments DLP display controllers.
+**Embedded Software Engineer — Texas Instruments**  
+**M.Eng. Embedded Systems — University of Maryland**
 
-My work sits where **firmware meets silicon**: real-time control, image-quality features, hardware bring-up, cross-controller synchronization, and test automation. I like getting close to the signal—reading the trace, checking the timing, and following a problem all the way from the board to the code.
-
-<p align="center"><b>DESIGN</b> &nbsp;→&nbsp; <b>IMPLEMENT</b> &nbsp;→&nbsp; <b>MEASURE</b> &nbsp;→&nbsp; <b>DEBUG</b> &nbsp;→&nbsp; <b>SHIP</b></p>
-
-## 02 &nbsp; ENGINEERING IMPACT
+## 02 &nbsp; SKILLS
 
 <table>
   <tr>
-    <td align="center" width="33%"><h1>97%</h1><b>LESS LUT STORAGE</b><br /><sub>Compression approach; patent filing in progress</sub></td>
-    <td align="center" width="33%"><h1>40%</h1><b>FASTER LUT LOADING</b><br /><sub>Compared with the legacy implementation</sub></td>
-    <td align="center" width="33%"><h1>~24h</h1><b>PRE-SILICON BRING-UP</b><br /><sub>First LPCW platform on FPGA</sub></td>
-  </tr>
-</table>
-
-<table>
-  <tr>
-    <td width="50%" valign="top"><h3>◈ Real-time display firmware</h3>Microsecond-level DMD control and dual-controller synchronization for demanding display pipelines.</td>
-    <td width="50%" valign="top"><h3>◈ Customer feature delivery</h3>AMD FreeSync / variable refresh rate support delivered through customer certification.</td>
+    <td width="50%" valign="top"><h3>▸ Firmware development</h3>Embedded C · C++ · Python<br />ARM Cortex-M · STM32 · ESP32<br />Bare-metal firmware · Register-level debugging</td>
+    <td width="50%" valign="top"><h3>▸ Real-time systems</h3>Task and thread fundamentals<br />Synchronization · Timing · Concurrency<br />RTOS concepts · Deterministic behavior</td>
   </tr>
   <tr>
-    <td width="50%" valign="top"><h3>◈ Hardware/software integration</h3>Firmware integrated and debugged on FPGA, with hands-on pre-silicon bring-up.</td>
-    <td width="50%" valign="top"><h3>◈ Engineering velocity</h3>Per-PR CI automation to flash, test, and report results across <b>3 repositories</b>.</td>
-  </tr>
-</table>
-
-## 03 &nbsp; TECHNICAL TOOLKIT
-
-<table>
-  <tr>
-    <td width="50%" valign="top"><h3>▸ Firmware & platforms</h3>C · C++ · Python<br />ARM Cortex-M · STM32 · ESP32<br />Register-level debugging</td>
-    <td width="50%" valign="top"><h3>▸ Real-time & control</h3>Microsecond-level control · PWM<br />Tachometer feedback · Synchronization<br />RTOS concepts</td>
+    <td width="50%" valign="top"><h3>▸ Embedded interfaces</h3>I²C · SPI · UART · CAN<br />GPIO · PWM · Sensor integration</td>
+    <td width="50%" valign="top"><h3>▸ Hardware/software integration</h3>FPGA prototyping · Board bring-up<br />Oscilloscopes · Logic analyzers<br />ARM DSTREAM · Fault isolation</td>
   </tr>
   <tr>
-    <td width="50%" valign="top"><h3>▸ Interfaces</h3>I²C · SPI · UART · CAN · GPIO</td>
-    <td width="50%" valign="top"><h3>▸ Bring-up, debug & test</h3>FPGA · ARM DSTREAM · Oscilloscopes<br />Logic analyzers · Linux · Git · QEMU<br />Automated flashing and validation</td>
+    <td width="50%" valign="top"><h3>▸ Verification & automation</h3>CI/CD · Automated flashing and testing<br />Data capture · Debug logging<br />Regression and validation workflows</td>
+    <td width="50%" valign="top"><h3>▸ Development environment</h3>Linux · Git · QEMU<br />STM32CubeIDE · VS Code<br />Build, debug, and version-control workflows</td>
   </tr>
 </table>
 
@@ -70,27 +49,24 @@ My work sits where **firmware meets silicon**: real-time control, image-quality 
   <img src="https://img.shields.io/badge/CI%2FCD-31F3CF?style=flat-square&logo=githubactions&logoColor=101B2A" alt="CI/CD" />
 </p>
 
-## 04 &nbsp; SELECTED WORK
-
-### Display firmware & silicon integration — Texas Instruments
-
-Production firmware for DLP display controllers: image-quality features, compressed LUT delivery, precise DMD sequencing, synchronized controllers, and customer-facing VRR validation. **This work is proprietary.**
+## 03 &nbsp; PROJECTS
 
 ### PWM fan control loop — [STM repository](https://github.com/Naveen-rs-grad/STM/tree/main/ControlLoop/ControlLoop_DCFan)
 
-An embedded control project using PWM output and tachometer feedback to measure and regulate fan speed, with controller experiments and captured data for analysis.
+An embedded control project using PWM output and tachometer feedback to measure and regulate fan speed. Demonstrates peripheral control, feedback, data capture, and analysis.
 
 ### RehabPulse — wearable knee-angle prototype
 
-Prototyping a wearable motion-measurement system using ESP32 and MPU6050 sensors, with a focus on practical sensing, calibration, and clear feedback.
+A personal embedded prototype using ESP32 and MPU6050 sensors. Exploring sensor integration, calibration, motion measurement, and practical wearable feedback.
 
-## 05 &nbsp; CURRENTLY BUILDING
+## 04 &nbsp; EDUCATION & CURRENT FOCUS
 
-- Deepening my embedded systems foundation at **UMD**; also pursuing a **Graduate Certificate in Engineering AI**.
-- Exploring real-time firmware, embedded software architecture, hardware/software co-design, and dependable systems.
-- Preparing for **Summer 2027 embedded firmware / systems internships**.
+- **M.Eng. in Embedded Systems**, University of Maryland
+- **Graduate Certificate in Engineering AI**, University of Maryland
+- Current interests: embedded firmware, RTOS, real-time control, hardware/software co-design, and dependable systems
+- Preparing for **Summer 2027 embedded firmware / systems internships**
 
-## 06 &nbsp; GITHUB ACTIVITY
+## 05 &nbsp; GITHUB ACTIVITY
 
 <p align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=Naveen-rs-grad&show_icons=true&hide_border=true&rank_icon=github&bg_color=101b2a&title_color=31f3cf&icon_color=70b7ff&text_color=e6edf3" alt="GitHub contribution stats" />
